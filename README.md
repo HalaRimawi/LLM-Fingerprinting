@@ -30,10 +30,8 @@ No manual dataset download or upload is required. Running the data preparation n
 - `prepared_holdout.csv`: 404 reserved test rows, the 30 final features and model labels.
 - `feature_sets.csv`: 30 training-selected feature names for each of the five folds and 30 final development-selected features. The folds retain their individual feature lists to prevent selection leakage.
 
-The main notebook uses the fold labels to create training/validation matrices and standardizes LR from training statistics only. The hold-out is loaded for final evaluation. Results are internal hold-out estimates, not an external benchmark.
-
+The main notebook uses the fold labels to create training/validation matrices and standardizes LR from training statistics only.
 ## Dataset and attribution
 
 [Name That LLM – 13k API Responses with Provenance](https://www.kaggle.com/datasets/alisheryusufov/name-that-llm-13k-api-responses-with-provenance), published by **alisheryusufov**, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The included `train.csv` is unchanged; the prepared numerical files are derived by matching, sampling, splitting and feature extraction. Original license and WordNet attribution are included.
 
-Course references and practical adaptations are listed in the notebooks.
